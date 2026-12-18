@@ -4,6 +4,8 @@
 [![English](https://ysl-ryudo.github.io/assets/diagrams/language-en.svg)](README.md) [![한국어 (현재 언어)](https://ysl-ryudo.github.io/assets/diagrams/language-ko-current.svg)](README.ko.md) [![日本語](https://ysl-ryudo.github.io/assets/diagrams/language-ja.svg)](README.ja.md)
 <!-- /portfolio-languages -->
 
+[버전별 실험 코드 및 결과](archive/)
+
 **WISA 2026: 제1저자, 포스터 발표**
 
 [제27회 World Conference on Information Security Applications](https://wisa.or.kr/)

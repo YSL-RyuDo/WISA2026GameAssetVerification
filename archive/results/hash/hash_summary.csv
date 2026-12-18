@@ -1,0 +1,57 @@
+﻿method,transform_code,transform_type,avg_top1_distance,avg_margin,top1_accuracy,top3_accuracy,n
+ahash,brightness_120,Brightness,0.86,14.94,100.0,100.0,50
+ahash,crop_10,Center crop,6.08,10.6,100.0,100.0,50
+ahash,crop_20,Center crop,11.28,6.1,88.0,96.0,50
+ahash,jpeg_q50,JPEG compression,0.04,15.82,100.0,100.0,50
+ahash,jpeg_q75,JPEG compression,0.08,15.78,100.0,100.0,50
+ahash,jpeg_q95,JPEG compression,0.02,15.82,100.0,100.0,50
+ahash,metadata_strip,Metadata stripping,0.0,15.82,100.0,100.0,50
+ahash,png_to_jpeg,Format conversion,0.0,15.82,100.0,100.0,50
+ahash,png_to_webp,Format conversion,0.04,15.78,100.0,100.0,50
+ahash,resize_25,Resize,0.04,15.78,100.0,100.0,50
+ahash,resize_50,Resize,0.06,15.82,100.0,100.0,50
+ahash,saturation_120,Saturation,0.2,15.68,100.0,100.0,50
+ahash,screenshot,Screenshot simulation,7.42,4.54,2.0,8.0,50
+ahash,watermark,Watermark overlay,0.24,15.68,100.0,100.0,50
+dhash,brightness_120,Brightness,1.68,18.98,100.0,100.0,50
+dhash,crop_10,Center crop,9.48,11.06,94.0,100.0,50
+dhash,crop_20,Center crop,16.4,5.14,74.0,78.0,50
+dhash,jpeg_q50,JPEG compression,0.36,20.12,100.0,100.0,50
+dhash,jpeg_q75,JPEG compression,0.14,20.52,100.0,100.0,50
+dhash,jpeg_q95,JPEG compression,0.08,20.6,100.0,100.0,50
+dhash,metadata_strip,Metadata stripping,0.0,20.68,100.0,100.0,50
+dhash,png_to_jpeg,Format conversion,0.06,20.68,100.0,100.0,50
+dhash,png_to_webp,Format conversion,0.68,20.04,100.0,100.0,50
+dhash,resize_25,Resize,0.18,20.44,100.0,100.0,50
+dhash,resize_50,Resize,0.1,20.52,100.0,100.0,50
+dhash,saturation_120,Saturation,0.96,19.62,100.0,100.0,50
+dhash,screenshot,Screenshot simulation,19.76,2.1,12.0,18.0,50
+dhash,watermark,Watermark overlay,0.86,19.74,100.0,100.0,50
+phash,brightness_120,Brightness,1.84,20.52,100.0,100.0,50
+phash,crop_10,Center crop,10.6,11.72,100.0,100.0,50
+phash,crop_20,Center crop,18.72,4.32,72.0,88.0,50
+phash,jpeg_q50,JPEG compression,0.32,22.0,100.0,100.0,50
+phash,jpeg_q75,JPEG compression,0.28,22.04,100.0,100.0,50
+phash,jpeg_q95,JPEG compression,0.36,21.96,100.0,100.0,50
+phash,metadata_strip,Metadata stripping,0.0,22.2,100.0,100.0,50
+phash,png_to_jpeg,Format conversion,0.2,22.04,100.0,100.0,50
+phash,png_to_webp,Format conversion,0.4,21.8,100.0,100.0,50
+phash,resize_25,Resize,0.4,21.84,100.0,100.0,50
+phash,resize_50,Resize,0.24,21.92,100.0,100.0,50
+phash,saturation_120,Saturation,0.44,21.8,100.0,100.0,50
+phash,screenshot,Screenshot simulation,21.4,1.64,10.0,18.0,50
+phash,watermark,Watermark overlay,0.56,21.72,100.0,100.0,50
+whash,brightness_120,Brightness,0.6,14.84,100.0,100.0,50
+whash,crop_10,Center crop,6.96,9.84,100.0,100.0,50
+whash,crop_20,Center crop,11.84,5.72,76.0,92.0,50
+whash,jpeg_q50,JPEG compression,0.0,15.44,100.0,100.0,50
+whash,jpeg_q75,JPEG compression,0.04,15.36,100.0,100.0,50
+whash,jpeg_q95,JPEG compression,0.0,15.44,100.0,100.0,50
+whash,metadata_strip,Metadata stripping,0.0,15.44,100.0,100.0,50
+whash,png_to_jpeg,Format conversion,0.0,15.44,100.0,100.0,50
+whash,png_to_webp,Format conversion,0.0,15.44,100.0,100.0,50
+whash,resize_25,Resize,0.08,15.32,100.0,100.0,50
+whash,resize_50,Resize,0.0,15.44,100.0,100.0,50
+whash,saturation_120,Saturation,0.08,15.32,100.0,100.0,50
+whash,screenshot,Screenshot simulation,9.24,2.24,2.0,8.0,50
+whash,watermark,Watermark overlay,0.0,15.44,100.0,100.0,50

@@ -1,0 +1,5 @@
+﻿group,c2pa_status,count
+control,S0,50
+control,S2,200
+signed_original,S0,50
+transformed,S2,700

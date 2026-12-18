@@ -1,0 +1,15 @@
+﻿transform_code,manifest_presence_rate,validation_success_rate
+brightness_120,0.0,0.0
+crop_10,0.0,0.0
+crop_20,0.0,0.0
+jpeg_q50,0.0,0.0
+jpeg_q75,0.0,0.0
+jpeg_q95,0.0,0.0
+metadata_strip,0.0,0.0
+png_to_jpeg,0.0,0.0
+png_to_webp,0.0,0.0
+resize_25,0.0,0.0
+resize_50,0.0,0.0
+saturation_120,0.0,0.0
+screenshot,0.0,0.0
+watermark,0.0,0.0
